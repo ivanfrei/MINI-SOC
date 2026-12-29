@@ -28,28 +28,18 @@ O sensor escuta em uma interface isolada, sem tocar na rede doméstica. Os event
 ## Stack
 
 | Componente | Papel | Status |
-|---|---|---|
 | Suricata | IDS, captura e detecção | Planejado |
 | Grafana | Visualização e dashboards | Planejado |
 | ET Open | Conjunto de regras | Planejado |
 | Linux Mint 22.3 | Sistema base | Pronto |
 
-## Escopo
+## OBJETIVOS:
 
-**Fase 1 — camadas 1 e 2 (até 01/02/2027)**
+Fase 1 — camadas 1 e 2 (até 01/02/2027)
 - Suricata coletando e gerando eventos
 - Grafana lendo esses eventos
 - Coleta de logs do host
 
-**Fase 2 — sem data**
+Fase 2 — sem data
 - Correlação entre eventos de rede e de host
 - Mapeamento dos alertas para MITRE ATT&CK
-
-## Documentação
-
-- [Diário de bordo](docs/diario.md) — registro de cada etapa, decisões e problemas
-- [Relatórios de incidente](relatorios/) — análises de alertas investigados
-
-## Como rodar
-
-Instruções de instalação e execução serão adicionadas conforme as camadas forem implementadas.
